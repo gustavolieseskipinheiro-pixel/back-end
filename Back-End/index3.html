@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 3 - Triângulos</title>
+</head>
+<body>
+    <h3>Verificador de Triângulos</h3>
+    <p>Lado A: <input type="number" id="a"></p>
+    <p>Lado B: <input type="number" id="b"></p>
+    <p>Lado C: <input type="number" id="c"></p>
+    <button onclick="verificar()">Verificar</button>
+    <p id="res"></p>
+
+    <script>
+        function verificar() {
+            let a = Number(document.getElementById("a").value);
+            let b = Number(document.getElementById("b").value);
+            let c = Number(document.getElementById("c").value);
+            let res = document.getElementById("res");
+
+            if (a < b + c && b < a + c && c < a + b) {
+                if (a == b && b == c) {
+                    res.innerHTML = "Triângulo Equilátero";
+                } else if (a == b || a == c || b == c) {
+                    res.innerHTML = "Triângulo Isósceles";
+                } else {
+                    res.innerHTML = "Triângulo Escaleno";
+                }
+            } else {
+                res.innerHTML = "Os valores não formam um triângulo";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 2 - Multa</title>
+</head>
+<body>
+    <p>Velocidade permitida (km/h):</p>
+    <input type="number" id="p" placeholder="Ex: 80">
+    <p>Velocidade do condutor (km/h):</p>
+    <input type="number" id="v" placeholder="Ex: 90">
+    <button onclick="verificar()">Verificar</button>
+    <p id="res"></p>
+
+    <script>
+        function verificar() {
+            let p = Number(document.getElementById("p").value);
+            let v = Number(document.getElementById("v").value);
+            let res = document.getElementById("res");
+
+            if (v <= p) {
+                res.innerHTML = "Sem multa";
+            } else if (v <= p * 1.2) {
+                res.innerHTML = "Multa leve";
+            } else {
+                res.innerHTML = "Multa grave";
+            }
+        }
+    </script>
+</body>
+</html>

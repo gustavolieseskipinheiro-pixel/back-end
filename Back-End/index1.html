@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 1 - Par ou Ímpar</title>
+</head>
+<body>
+    <p>Digite um número:</p>
+    <input type="number" id="n">
+    <button onclick="verificar()">Verificar</button>
+    <p id="res"></p>
+
+    <script>
+        function verificar() {
+            let n = Number(document.getElementById("n").value);
+            let res = document.getElementById("res");
+
+            if (n % 2 == 0) {
+                res.innerHTML = "O número é <strong>Par</strong>";
+            } else {
+                res.innerHTML = "O número é <strong>Ímpar</strong>";
+            }
+        }
+    </script>
+</body>
+</html>

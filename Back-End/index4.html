@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 4 - Maior Número</title>
+</head>
+<body>
+    <h3>Digite 3 números</h3>
+    <input type="number" id="n1" placeholder="N1">
+    <input type="number" id="n2" placeholder="N2">
+    <input type="number" id="n3" placeholder="N3">
+    <button onclick="verificarMaior()">Ver maior</button>
+    <p id="res"></p>
+
+    <script>
+        function verificarMaior() {
+            let n1 = Number(document.getElementById("n1").value);
+            let n2 = Number(document.getElementById("n2").value);
+            let n3 = Number(document.getElementById("n3").value);
+            let res = document.getElementById("res");
+
+            let m = n1;
+            if (n2 > m) m = n2;
+            if (n3 > m) m = n3;
+
+            res.innerHTML = "O maior número digitado foi: " + m;
+        }
+    </script>
+</body>
+</html>

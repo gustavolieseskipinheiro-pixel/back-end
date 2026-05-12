@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 5 - Notas</title>
+</head>
+<body>
+    <p>Digite a nota do aluno (0-100):</p>
+    <input type="number" id="nota">
+    <button onclick="verificar()">Verificar Situação</button>
+    <p id="res"></p>
+
+    <script>
+        function verificar() {
+            let nota = Number(document.getElementById("nota").value);
+            let res = document.getElementById("res");
+
+            if (nota >= 60) {
+                res.innerHTML = "<span style='color: green'>Aprovado</span>";
+            } else if (nota >= 40) {
+                res.innerHTML = "<span style='color: orange'>Recuperação</span>";
+            } else {
+                res.innerHTML = "<span style='color: red'>Reprovado</span>";
+            }
+        }
+    </script>
+</body>
+</html>
